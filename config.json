@@ -1,5 +1,5 @@
 {
-  "database_path": "notes.db",
+  "database_path": "output\\notes.db",
   "font_family": "JetBrains Mono",
   "font_size": 13,
   "theme": "dark",
